@@ -19,3 +19,5 @@ further_analysis/
 
 # IDE
 .vscode/
+
+data/
